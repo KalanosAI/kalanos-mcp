@@ -1,5 +1,7 @@
 # Kalanos MCP
 
+> Part of the Kalanos ecosystem. [Get Kalanos Grader →](https://github.com/KalanosAI/kalanos)
+
 ![Kalanos MCP: choose robotics training episodes with evidence and load them with LeRobot.](docs/assets/kalanos-mcp-banner.svg)
 
 [![Tests](https://github.com/KalanosAI/kalanos-mcp/actions/workflows/tests.yml/badge.svg)](https://github.com/KalanosAI/kalanos-mcp/actions/workflows/tests.yml)
